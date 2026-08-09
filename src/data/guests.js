@@ -1,0 +1,93 @@
+export const GUESTS = [
+  {
+    id: "mona-kattan",
+    name: "Mona Kattan",
+    profession: "Entrepreneurs",
+    title: "Co-Founder Huda Beauty & Kayali",
+    bio: "Mona Kattan is an Iraqi-American entrepreneur, investor, and global beauty pioneer. As co-founder of Huda Beauty and creator of Kayali Fragrances, she transformed her personal passion into a global multimillion-dollar luxury empire.",
+    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80",
+    quote: "True luxury is waking up with peace of mind and knowing your heart is genuine.",
+    episodesCount: 2,
+    instagram: "@monakattan",
+    twitter: "@monakattan",
+    episodeIds: ["ep-mona-kattan", "ep-together-huda-mona"]
+  },
+  {
+    id: "mohamed-hadid",
+    name: "Mohamed Hadid",
+    profession: "Public Figures",
+    title: "Real Estate Developer & Architect",
+    bio: "Mohamed Hadid is a Palestinian-American real estate developer renowned for building landmark luxury estates and Ritz-Carlton hotels. He is father to world-renowned models Gigi, Bella, and Anwar Hadid.",
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1000&q=80",
+    quote: "You can take away a person's house, but you can never take away their dignity.",
+    episodesCount: 1,
+    instagram: "@mohamedhadid",
+    twitter: "@mohamedhadid",
+    episodeIds: ["ep-mohamed-hadid"]
+  },
+  {
+    id: "bassem-youssef",
+    name: "Bassem Youssef",
+    profession: "Creators",
+    title: "Surgeon, Comedian & Author",
+    bio: "Bassem Youssef is an Egyptian cardiothoracic surgeon who became the most prominent satirist in the Middle East with his hit show Al-Bernameg, earning global acclaim as the 'Jon Stewart of the Arab World'.",
+    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1000&q=80",
+    quote: "Humor is the highest form of courage when facing darkness.",
+    episodesCount: 1,
+    instagram: "@bassem",
+    twitter: "@byoussef",
+    episodeIds: ["ep-bassem-youssef"]
+  },
+  {
+    id: "huda-kattan",
+    name: "Huda Kattan",
+    profession: "Entrepreneurs",
+    title: "Founder & CEO of Huda Beauty",
+    bio: "Huda Kattan is one of Forbes' most powerful self-made women. Starting as a makeup blogger in Dubai, she built Huda Beauty into one of the world's most influential cosmetics brands.",
+    image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=80",
+    quote: "Failure is just feedback telling you where the magic actually lives.",
+    episodesCount: 1,
+    instagram: "@huda",
+    twitter: "@hudabeauty",
+    episodeIds: ["ep-together-huda-mona"]
+  },
+  {
+    id: "steve-harvey",
+    name: "Steve Harvey",
+    profession: "Public Figures",
+    title: "Global Television Host & Author",
+    bio: "Steve Harvey is an Emmy-winning entertainer, author, and host of Family Feud. His inspirational journey from homelessness to global media leadership has inspired millions around the globe.",
+    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1000&q=80",
+    quote: "If you want to succeed, you gotta fail until failing gets tired of you.",
+    episodesCount: 1,
+    instagram: "@iamsteveharvey",
+    twitter: "@IAmSteveHarvey",
+    episodeIds: ["ep-steve-harvey"]
+  },
+  {
+    id: "karen-wazen",
+    name: "Karen Wazen",
+    profession: "Creators",
+    title: "Fashion Entrepreneur & Creator",
+    bio: "Karen Wazen Bakhazi is a Lebanese fashion entrepreneur, mother of three, and digital powerhouse based in Dubai. She founded Karen Wazen Eyewear, worn by international celebrities worldwide.",
+    image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1000&q=80",
+    quote: "The curated highlight reel will never satisfy a heart longing for real connection.",
+    episodesCount: 1,
+    instagram: "@karenwazen",
+    twitter: "@karenwazen",
+    episodeIds: ["ep-karen-wazen"]
+  },
+  {
+    id: "anas-bukhash",
+    name: "Anas Bukhash",
+    profession: "Leaders",
+    title: "Host, Serial Entrepreneur & Speaker",
+    bio: "Anas Bukhash is an Emirati serial entrepreneur, keynote speaker, and founder of Bukhash Brothers. He created #ABtalks to spark raw, honest, and transformative conversations that peel back the public veil of world leaders and achievers.",
+    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80",
+    quote: "Challenging the status-quo comes naturally to me as I consciously break traditional codes to bring human courage to the fore.",
+    episodesCount: 150,
+    instagram: "@anasbukhash",
+    twitter: "@anasbukhash",
+    episodeIds: ["ep-mona-kattan", "ep-mohamed-hadid", "ep-bassem-youssef", "ep-special-mental-health"]
+  }
+];

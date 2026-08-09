@@ -1,0 +1,82 @@
+:root {
+  /* 5 Core Soft Pastel Identity Tokens */
+  --berry-bliss: #E56399;
+  --waffle-dream: #D3A588;
+  --vanilla-velvet: #ECE2D0;
+  --icy-mint: #7ED1B9;
+  --rich-mocha: #7A6563;
+
+  /* Derived Tones & Shades for High Elegance */
+  --vanilla-light: #F7F3EC;
+  --vanilla-card: #F2E9DC;
+  --vanilla-glass: rgba(247, 243, 236, 0.85);
+
+  --mocha-dark: #322726;       /* Primary Headings & Dark Text */
+  --mocha-deep: #251D1C;       /* Luxury Dark Contrast Sections & Footer */
+  --mocha-text: #4E3E3C;       /* Body Copy Text */
+  --mocha-muted: #8E7A78;      /* Muted Captions & Subtitles */
+  --mocha-border: rgba(122, 101, 99, 0.18);
+  --mocha-border-strong: rgba(122, 101, 99, 0.32);
+
+  --berry-hover: #D84D87;
+  --berry-subtle: rgba(229, 99, 153, 0.14);
+  --berry-glow: rgba(229, 99, 153, 0.28);
+
+  --mint-hover: #6BC0A8;
+  --mint-subtle: rgba(126, 209, 185, 0.2);
+  --mint-glow: rgba(126, 209, 185, 0.32);
+
+  --waffle-subtle: rgba(211, 165, 136, 0.22);
+  --waffle-card: rgba(211, 165, 136, 0.14);
+  --waffle-glow: rgba(211, 165, 136, 0.3);
+
+  /* Primary Theme Mapping */
+  --bg-primary: var(--vanilla-velvet);
+  --bg-secondary: #E3D7C5;
+  --bg-tertiary: #D8CAB6;
+  --bg-card: var(--vanilla-card);
+
+  --text-primary: var(--mocha-dark);
+  --text-secondary: var(--mocha-text);
+  --text-muted: var(--mocha-muted);
+  --text-inverse: #FFFFFF;
+
+  --accent-berry: var(--berry-bliss);
+  --accent-mint: var(--icy-mint);
+  --accent-waffle: var(--waffle-dream);
+  --accent-mocha: var(--rich-mocha);
+
+  --border-subtle: var(--mocha-border);
+  --border-medium: var(--mocha-border-strong);
+
+  /* Soft Pastel Gradients */
+  --grad-berry-waffle: linear-gradient(135deg, #E56399 0%, #D3A588 100%);
+  --grad-waffle-vanilla: linear-gradient(135deg, #D3A588 0%, #ECE2D0 100%);
+  --grad-vanilla-mint: linear-gradient(135deg, #ECE2D0 0%, #7ED1B9 100%);
+  --grad-mint-berry: linear-gradient(135deg, #7ED1B9 0%, #E56399 100%);
+  --grad-berry-mint: linear-gradient(135deg, #E56399 0%, #7ED1B9 100%);
+
+  /* Typography */
+  --font-sans: 'Outfit', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-arabic: 'Amiri', serif;
+
+  /* Layout Spacing */
+  --container-max: 1380px;
+  --header-height: 84px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Animations */
+  --transition-fast: 0.15s ease;
+  --transition-smooth: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Shadows */
+  --shadow-card: 0 10px 30px -10px rgba(122, 101, 99, 0.12);
+  --shadow-soft: 0 20px 45px rgba(122, 101, 99, 0.1);
+  --shadow-berry: 0 10px 30px rgba(229, 99, 153, 0.35);
+  --shadow-mint: 0 10px 30px rgba(126, 209, 185, 0.35);
+}

@@ -1,0 +1,201 @@
+@import './variables.css';
+
+/* Global Reset & Base Styles */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: var(--bg-primary);
+  line-height: 1.65;
+  color: var(--text-primary);
+}
+
+/* Custom Soft Scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--waffle-dream);
+  border-radius: 6px;
+  border: 2px solid var(--bg-primary);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--berry-bliss);
+}
+
+/* Typography Base */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--mocha-dark);
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 6vw, 4.8rem);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 700;
+}
+
+h3 {
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+}
+
+p {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: var(--transition-fast);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+  outline: none;
+}
+
+/* Container Layout */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding: 0 2.5rem;
+  }
+}
+
+/* Glassmorphism Pastel Card Utility */
+.glass-panel {
+  background: var(--vanilla-light);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--mocha-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  transition: var(--transition-smooth);
+}
+
+.glass-panel:hover {
+  border-color: var(--waffle-dream);
+  box-shadow: var(--shadow-soft);
+  transform: translateY(-2px);
+}
+
+.glass-panel-glow {
+  background: var(--vanilla-card);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--mocha-border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  position: relative;
+  transition: var(--transition-smooth);
+}
+
+.glass-panel-glow:hover {
+  border-color: var(--berry-bliss);
+  box-shadow: 0 15px 40px -10px rgba(229, 99, 153, 0.25);
+  transform: translateY(-3px);
+}
+
+/* Soft Pastel Gradient Highlights */
+.text-gradient-berry {
+  background: var(--grad-berry-waffle);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-mint {
+  background: var(--grad-mint-berry);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-mocha {
+  background: linear-gradient(135deg, var(--mocha-dark) 40%, var(--berry-bliss) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Section Wrapper */
+.section {
+  padding: 5rem 0;
+  position: relative;
+}
+
+@media (min-width: 992px) {
+  .section {
+    padding: 7rem 0;
+  }
+}
+
+/* Badge Pills */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.38rem 0.95rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  background: var(--berry-subtle);
+  color: var(--berry-bliss);
+  border: 1px solid rgba(229, 99, 153, 0.35);
+}
+
+.badge-mint {
+  background: var(--mint-subtle);
+  color: #3E8D77;
+  border: 1px solid rgba(126, 209, 185, 0.45);
+}
+
+.badge-waffle {
+  background: var(--waffle-subtle);
+  color: #8C5C3F;
+  border: 1px solid rgba(211, 165, 136, 0.45);
+}
+
+.badge-mocha {
+  background: rgba(122, 101, 99, 0.12);
+  color: var(--mocha-dark);
+  border: 1px solid var(--mocha-border);
+}
